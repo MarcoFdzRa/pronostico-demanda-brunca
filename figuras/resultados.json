@@ -1,0 +1,371 @@
+{
+ "theta": {
+  "Total": 0.29,
+  "Linea A": -0.996,
+  "Linea B": 0.198,
+  "Linea C": 0.141,
+  "Linea D": -0.995,
+  "Linea E": -0.992
+ },
+ "mase_prueba": {
+  "Media histórica": {
+   "Total": 0.533,
+   "Linea A": 0.416,
+   "Linea B": 0.535,
+   "Linea C": 0.907,
+   "Linea D": 0.419,
+   "Linea E": 0.564,
+   "Promedio": 0.562
+  },
+  "Ingenuo estacional": {
+   "Total": 0.605,
+   "Linea A": 0.666,
+   "Linea B": 0.472,
+   "Linea C": 1.379,
+   "Linea D": 0.404,
+   "Linea E": 0.876,
+   "Promedio": 0.733
+  },
+  "ETS simple": {
+   "Total": 0.262,
+   "Linea A": 0.416,
+   "Linea B": 0.224,
+   "Linea C": 0.907,
+   "Linea D": 0.479,
+   "Linea E": 0.564,
+   "Promedio": 0.475
+  },
+  "Holt-Winters": {
+   "Total": 0.382,
+   "Linea A": 0.788,
+   "Linea B": 0.296,
+   "Linea C": 0.913,
+   "Linea D": 0.462,
+   "Linea E": 0.631,
+   "Promedio": 0.579
+  },
+  "SARIMA": {
+   "Total": 0.731,
+   "Linea A": 0.411,
+   "Linea B": 0.504,
+   "Linea C": 1.487,
+   "Linea D": 0.463,
+   "Linea E": 0.558,
+   "Promedio": 0.692
+  },
+  "SARIMA original": {
+   "Total": 0.731,
+   "Linea A": 0.584,
+   "Linea B": 0.504,
+   "Linea C": 1.487,
+   "Linea D": 0.455,
+   "Linea E": 0.631,
+   "Promedio": 0.732
+  },
+  "Regla del avance": {
+   "Total": 0.262,
+   "Linea A": 0.416,
+   "Linea B": 0.224,
+   "Linea C": 1.487,
+   "Linea D": 0.462,
+   "Linea E": 0.564,
+   "Promedio": 0.569
+  },
+  "Regla nueva": {
+   "Total": 0.262,
+   "Linea A": 0.416,
+   "Linea B": 0.224,
+   "Linea C": 1.379,
+   "Linea D": 0.462,
+   "Linea E": 0.564,
+   "Promedio": 0.551
+  }
+ },
+ "elegido": {
+  "Total": "ETS simple",
+  "Linea A": "Media histórica",
+  "Linea B": "ETS simple",
+  "Linea C": "Ingenuo estacional",
+  "Linea D": "Holt-Winters",
+  "Linea E": "Media histórica"
+ },
+ "residuos": {
+  "n": {
+   "Total": 34,
+   "Linea A": 34,
+   "Linea B": 34,
+   "Linea C": 22,
+   "Linea D": 34,
+   "Linea E": 34
+  },
+  "media": {
+   "Total": -2.42,
+   "Linea A": 0.0,
+   "Linea B": -5.96,
+   "Linea C": 4.26,
+   "Linea D": -0.1,
+   "Linea E": 0.0
+  },
+  "desv. est.": {
+   "Total": 9.1,
+   "Linea A": 13.76,
+   "Linea B": 29.68,
+   "Linea C": 16.45,
+   "Linea D": 13.66,
+   "Linea E": 21.12
+  },
+  "mínimo": {
+   "Total": -24.83,
+   "Linea A": -32.2,
+   "Linea B": -69.85,
+   "Linea C": -29.34,
+   "Linea D": -26.07,
+   "Linea E": -36.64
+  },
+  "máximo": {
+   "Total": 14.19,
+   "Linea A": 30.2,
+   "Linea B": 104.74,
+   "Linea C": 32.94,
+   "Linea D": 28.95,
+   "Linea E": 59.29
+  },
+  "p95 empírico": {
+   "Total": 12.9,
+   "Linea A": 21.29,
+   "Linea B": 24.28,
+   "Linea C": 26.9,
+   "Linea D": 21.9,
+   "Linea E": 33.56
+  },
+  "1,645·σ (normal)": {
+   "Total": 14.97,
+   "Linea A": 22.64,
+   "Linea B": 48.82,
+   "Linea C": 27.06,
+   "Linea D": 22.47,
+   "Linea E": 34.73
+  }
+ },
+ "sesgo": {
+  "entrenamiento": -2.42,
+  "prueba": -0.45,
+  "por_anio": {
+   "2023": -2.64,
+   "2024": -1.97,
+   "2025": -2.71
+  }
+ },
+ "ejemplo_mc": {
+  "f": 94.21,
+  "S95": 109.98
+ },
+ "validacion_inventario": {
+  "meses con faltante (de 72)": {
+   "Sin colchón (solo pronóstico)": 37,
+   "Monte Carlo normal": 5,
+   "Monte Carlo empírica sin centrar": 7,
+   "Monte Carlo empírica centrada": 7
+  },
+  "servicio observado %": {
+   "Sin colchón (solo pronóstico)": 48.61,
+   "Monte Carlo normal": 93.06,
+   "Monte Carlo empírica sin centrar": 90.28,
+   "Monte Carlo empírica centrada": 90.28
+  },
+  "colchón promedio %": {
+   "Sin colchón (solo pronóstico)": 0.0,
+   "Monte Carlo normal": 30.42,
+   "Monte Carlo empírica sin centrar": 26.26,
+   "Monte Carlo empírica centrada": 27.16
+  },
+  "sobrante promedio": {
+   "Sin colchón (solo pronóstico)": 5.43,
+   "Monte Carlo normal": 27.92,
+   "Monte Carlo empírica sin centrar": 24.18,
+   "Monte Carlo empírica centrada": 25.03
+  },
+  "faltante promedio": {
+   "Sin colchón (solo pronóstico)": 6.04,
+   "Monte Carlo normal": 0.28,
+   "Monte Carlo empírica sin centrar": 0.31,
+   "Monte Carlo empírica centrada": 0.35
+  }
+ },
+ "faltantes_serie": {
+  "Sin colchón (solo pronóstico)": {
+   "Total": 7,
+   "Linea A": 10,
+   "Linea B": 6,
+   "Linea C": 3,
+   "Linea D": 6,
+   "Linea E": 5
+  },
+  "Monte Carlo normal": {
+   "Total": 0,
+   "Linea A": 0,
+   "Linea B": 0,
+   "Linea C": 1,
+   "Linea D": 3,
+   "Linea E": 1
+  },
+  "Monte Carlo empírica sin centrar": {
+   "Total": 0,
+   "Linea A": 1,
+   "Linea B": 0,
+   "Linea C": 1,
+   "Linea D": 3,
+   "Linea E": 2
+  },
+  "Monte Carlo empírica centrada": {
+   "Total": 0,
+   "Linea A": 1,
+   "Linea B": 0,
+   "Linea C": 1,
+   "Linea D": 3,
+   "Linea E": 2
+  }
+ },
+ "colchon_serie": {
+  "Sin colchón (solo pronóstico)": {
+   "Total": 0.0,
+   "Linea A": 0.0,
+   "Linea B": 0.0,
+   "Linea C": 0.0,
+   "Linea D": 0.0,
+   "Linea E": 0.0
+  },
+  "Monte Carlo normal": {
+   "Total": 15.0,
+   "Linea A": 21.0,
+   "Linea B": 50.3,
+   "Linea C": 31.0,
+   "Linea D": 33.9,
+   "Linea E": 31.3
+  },
+  "Monte Carlo empírica sin centrar": {
+   "Total": 13.7,
+   "Linea A": 20.3,
+   "Linea B": 29.7,
+   "Linea C": 30.3,
+   "Linea D": 32.6,
+   "Linea E": 31.0
+  },
+  "Monte Carlo empírica centrada": {
+   "Total": 15.9,
+   "Linea A": 20.3,
+   "Linea B": 35.5,
+   "Linea C": 28.3,
+   "Linea D": 32.0,
+   "Linea E": 31.0
+  }
+ },
+ "sens_delta": {
+  "0.0": 0.551,
+  "0.02": 0.551,
+  "0.05": 0.551,
+  "0.1": 0.592,
+  "0.15": 0.585
+ },
+ "sens_servicio": [
+  {
+   "servicio objetivo": "90%",
+   "política": "Monte Carlo empírica centrada",
+   "faltantes esperados": 7.2,
+   "faltantes observados": 8,
+   "colchón promedio %": 20.6
+  },
+  {
+   "servicio objetivo": "90%",
+   "política": "Monte Carlo normal",
+   "faltantes esperados": 7.2,
+   "faltantes observados": 8,
+   "colchón promedio %": 23.7
+  },
+  {
+   "servicio objetivo": "95%",
+   "política": "Monte Carlo empírica centrada",
+   "faltantes esperados": 3.6,
+   "faltantes observados": 7,
+   "colchón promedio %": 27.2
+  },
+  {
+   "servicio objetivo": "95%",
+   "política": "Monte Carlo normal",
+   "faltantes esperados": 3.6,
+   "faltantes observados": 5,
+   "colchón promedio %": 30.4
+  },
+  {
+   "servicio objetivo": "99%",
+   "política": "Monte Carlo empírica centrada",
+   "faltantes esperados": 0.7,
+   "faltantes observados": 3,
+   "colchón promedio %": 48.8
+  },
+  {
+   "servicio objetivo": "99%",
+   "política": "Monte Carlo normal",
+   "faltantes esperados": 0.7,
+   "faltantes observados": 0,
+   "colchón promedio %": 43.2
+  }
+ ],
+ "sens_B": [
+  {
+   "residuos": "con el atípico",
+   "distribución": "empirica",
+   "σ de los residuos": 29.7,
+   "inventario de seguridad": 37.7,
+   "como % del pronóstico": 40.9
+  },
+  {
+   "residuos": "con el atípico",
+   "distribución": "normal",
+   "σ de los residuos": 29.7,
+   "inventario de seguridad": 48.7,
+   "como % del pronóstico": 52.9
+  },
+  {
+   "residuos": "sin el atípico",
+   "distribución": "empirica",
+   "σ de los residuos": 22.7,
+   "inventario de seguridad": 29.6,
+   "como % del pronóstico": 32.1
+  },
+  {
+   "residuos": "sin el atípico",
+   "distribución": "normal",
+   "σ de los residuos": 22.7,
+   "inventario de seguridad": 37.2,
+   "como % del pronóstico": 40.4
+  }
+ ],
+ "sens_horizonte": {
+  "pronóstico acumulado": {
+   "1": 94.2,
+   "2": 188.4,
+   "3": 282.6
+  },
+  "nivel 95 %": {
+   "1": 110.0,
+   "2": 210.8,
+   "3": 312.6
+  },
+  "inventario de seguridad": {
+   "1": 15.8,
+   "2": 22.4,
+   "3": 29.9
+  },
+  "% del pronóstico": {
+   "1": 16.7,
+   "2": 11.9,
+   "3": 10.6
+  },
+  "seguridad / √meses": {
+   "1": 15.8,
+   "2": 15.8,
+   "3": 17.3
+  }
+ }
+}
